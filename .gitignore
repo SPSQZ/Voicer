@@ -1,0 +1,32 @@
+# Environments & Build Artifacts
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+build/
+audio-engine/build/
+ui/node_modules/
+ui/dist/
+ui/dist-electron/
+ui/.vite/
+.pytest_cache/
+
+# Cached Models & Cloned Vendor Repos
+worker/vendor/
+worker/models/
+audio-engine/third_party/
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+
+# Audio Outputs, Benchmarks & Local App Data (keeps voice-bank/ character voices tracked)
+benchmarks/
+app-data/
+userData/
+*.mp3
+
+# Non-build Specs & Extra Documentation
+openspec/
+docs/
+.cache/
