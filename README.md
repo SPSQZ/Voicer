@@ -52,6 +52,8 @@ flowchart LR
 - **Visual Studio 2022** with *Desktop development with C++* & CMake
 - **Git**, **Node.js 20+**, and **[uv](https://docs.astral.sh/uv/)**
 
+See [Setup_Guide.md](./Setup_Guide.md) for the complete dependency map (where every library and model downloads locally), clean GitHub push workflow, and Windows troubleshooting.
+
 ### 1-Command Clone, Build & Launch
 
 ```powershell
